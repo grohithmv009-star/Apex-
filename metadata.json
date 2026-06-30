@@ -1,0 +1,6 @@
+{
+  "name": "Apex",
+  "description": "Immersive 3D template showroom and marketplace selling cutting-edge, high-performance website templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
